@@ -174,5 +174,5 @@ Nichtsdestotrotz habe ich Ihnen eine Basis gezeigt, auf der Sie sinnvollerweise 
 Ich hoffe, dies hilft Ihnen. Viel Spaß! 
 
 
-![image](https://github.com/user-attachments/assets/b4c5c860-1b60-44b5-9907-fc6eecb356a9)
+![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExOHV1Z3k1eTgyZjllajk4ZXlicWlnaDRrNjk3NnM1NTkyaG53ZTdpZCZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/l17M5uvfc1VosGUUP0/giphy.gif)
 
