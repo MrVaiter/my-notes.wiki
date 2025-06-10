@@ -140,7 +140,7 @@ Sie können die Gültigkeit der Verbindung mit den folgenden Befehlen überprüf
 
 Wenn der Benutzer die IP-Adresse anpingen und Inhalte von Ressourcen empfangen kann, dann war die Verbindung erfolgreich und das VPN funktioniert. Der nächste Schritt ist die Überprüfung der DNS-Erkennung. Der Benutzer sollte Inhalte von jedem Dienst über dessen vollständigen DNS-Namen empfangen können. Dies wird mit dem folgenden Befehl durchgeführt:
 
-``bash
+```bash
   kubectl get svc
   curl -v <svc_name>.<svc_namespace>.svc.cluster.local
   nslookup <svc_name>.<svc_namespace>.svc.cluster.local
